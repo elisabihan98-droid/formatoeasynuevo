@@ -1,0 +1,96 @@
+{
+  "brand": "EASY",
+  "tagline": "El Futuro del Retail de Mejoramiento del Hogar",
+  "client": "Cencosud",
+  "presenter": "Propuesta de Layout Flagship",
+  "year": "2026",
+  "zones": [
+    {
+      "id": 1,
+      "name": "Plaza Central",
+      "subtitle": "El nuevo punto de entrada",
+      "icon": "◈",
+      "color": "#F2E000",
+      "highlights": ["Gran pantalla / media wall", "Cafetería premium", "Punto de inspiración", "Eventos & workshops"],
+      "objective": "Convertir la tienda en un lugar donde quedarse, no solo comprar",
+      "trend": "Hub Social Urbano"
+    },
+    {
+      "id": 2,
+      "name": "Inspiración",
+      "subtitle": "Lifestyle & Design",
+      "icon": "◉",
+      "color": "#E8663A",
+      "highlights": ["Cocina completa funcional", "Living completo", "Jardín exterior", "QR por proyecto completo"],
+      "objective": "Retail inmersivo donde el cliente vive el producto antes de comprarlo",
+      "trend": "Showrooms Experienciales"
+    },
+    {
+      "id": 3,
+      "name": "Proyecto",
+      "subtitle": "Project Studio",
+      "icon": "◐",
+      "color": "#D41C1C",
+      "highlights": ["Estudio de cocina", "Estudio de baño", "Estudio de closet", "Arquitectos & Diseñadores"],
+      "objective": "Vender proyectos completos: diseño + materiales + instalación",
+      "trend": "La Sección Más Innovadora"
+    },
+    {
+      "id": 4,
+      "name": "Pro Hub",
+      "subtitle": "Pro Construction Hub",
+      "icon": "◧",
+      "color": "#9B1515",
+      "highlights": ["Layout warehouse", "Pro Desk grande", "Drive-in dedicado", "Compra por volumen"],
+      "objective": "40–50% de la tienda orientada al cliente profesional",
+      "trend": "B2B en Retail"
+    },
+    {
+      "id": 5,
+      "name": "Herramientas",
+      "subtitle": "Demo Zone",
+      "icon": "◑",
+      "color": "#E8A030",
+      "highlights": ["Mesas demo interactivas", "Pruebas de herramientas", "Talleres prácticos", "Zona experiencial"],
+      "objective": "Sección interactiva que convierte la compra en una experiencia",
+      "trend": "Try Before You Buy"
+    },
+    {
+      "id": 6,
+      "name": "Zona Digital",
+      "subtitle": "Omnicanalidad",
+      "icon": "◈",
+      "color": "#C84820",
+      "highlights": ["Pantallas de diseño 3D", "Realidad aumentada", "Scan & Go", "Click & Collect"],
+      "objective": "Integrar online y tienda física en un mismo recorrido fluido",
+      "trend": "Phygital Retail"
+    },
+    {
+      "id": 7,
+      "name": "Comunidad",
+      "subtitle": "Centro de Formación",
+      "icon": "◎",
+      "color": "#E03030",
+      "highlights": ["Cursos DIY", "Formación profesional", "Demos de herramientas", "Centro de conocimiento"],
+      "objective": "La tienda como ecosistema de aprendizaje y comunidad",
+      "trend": "Retail como Plataforma"
+    },
+    {
+      "id": 8,
+      "name": "Logística Rápida",
+      "subtitle": "Checkout sin fricción",
+      "icon": "◒",
+      "color": "#7A1010",
+      "highlights": ["Self checkout", "Retiro rápido", "Drive-in materiales", "Cero fricción"],
+      "objective": "Reducir al mínimo la fricción en el checkout final del recorrido",
+      "trend": "Frictionless Commerce"
+    }
+  ],
+  "trends": [
+    { "name": "Omnicanalidad", "description": "Integración física-digital sin fricciones" },
+    { "name": "Layout Flexible", "description": "Espacios modulares y adaptables" },
+    { "name": "Experiencia Inmersiva", "description": "El cliente vive el producto" },
+    { "name": "Espacios Pro", "description": "Foco en profesionales y proyectos" },
+    { "name": "Sostenibilidad", "description": "Diseño responsable y circular" }
+  ]
+}

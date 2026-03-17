@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EASY Flagship — Nueva Propuesta de Layout | Cencosud</title>
+  <meta name="description" content="Propuesta de arquitectura de retail para las tiendas flagship de EASY, Cencosud." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="../../shared/css/base.css" />
+  <link rel="stylesheet" href="css/theme.css" />
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+  <!-- Noise overlay -->
+  <div class="noise" aria-hidden="true"></div>
+
+  <!-- Progress bar -->
+  <div id="progress-bar" role="progressbar" aria-label="Progreso de lectura"></div>
+
+  <!-- ── Navigation ─────────────────────────────────────── -->
+  <nav class="nav" aria-label="Navegación principal">
+    <a href="../../index.html" class="nav__logo" style="display:flex;align-items:center;gap:0.75rem;text-decoration:none;">
+      <img src="assets/logo_easy.png" alt="EASY Cencosud" style="width:36px;height:36px;border-radius:50%;object-fit:cover;flex-shrink:0;" />
+      <span style="font-family:var(--font-mono);font-size:0.65rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--text-tertiary);">Propuesta Flagship 2026</span>
+    </a>
+    <div class="nav__dots" aria-hidden="true">
+      <div class="nav__dot active" title="Inicio"></div>
+      <div class="nav__dot" title="Tendencias"></div>
+      <div class="nav__dot" title="Las 8 Secciones"></div>
+      <div class="nav__dot" title="Planta Esquemática"></div>
+      <div class="nav__dot" title="Idea Rectora"></div>
+      <div class="nav__dot" title="Recorrido"></div>
+      <div class="nav__dot" title="Cierre"></div>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════════════════════════════════════
+       01 HERO
+       ══════════════════════════════════════════════════════ -->
+  <section class="section hero" id="s-hero" aria-label="Hero">
+    <div class="hero__bg-grid" aria-hidden="true"></div>
+    <div class="hero__glow" aria-hidden="true"></div>
+
+    <div class="container" style="position:relative;z-index:2;">
+      <div class="hero__eyebrow" style="display:flex;align-items:center;gap:0.75rem;margin-bottom:1.5rem;">
+        <div class="hero__line" aria-hidden="true"></div>
+        <span class="label">Propuesta Estratégica · Cencosud · 2026</span>
+      </div>
+
+      <h1 class="hero__title" aria-label="EASY El Futuro del Retail">
+        <span class="line">EASY</span>
+        <span class="line line--accent">FLAGSHIP</span>
+        <span class="line line--outline">STORE</span>
+      </h1>
+
+      <p class="hero__subtitle">
+        Una nueva arquitectura de retail que transforma la tienda en un destino: 
+        8 secciones diferenciadas, experiencia inmersiva y máxima integración 
+        omnicanal para liderar el mejoramiento del hogar en Latinoamérica.
+      </p>
+
+      <div class="hero__meta">
+        <div class="hero__meta-item">
+          <span class="meta-label">Presentado a</span>
+          <span class="meta-value">Cencosud</span>
+        </div>
+        <div class="hero__meta-item">
+          <span class="meta-label">Formato</span>
+          <span class="meta-value">Tienda Flagship</span>
+        </div>
+        <div class="hero__meta-item">
+          <span class="meta-label">Año</span>
+          <span class="meta-value">2026</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__scroll-hint" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       02 TENDENCIAS QUE DOMINAN HOY
+       ══════════════════════════════════════════════════════ -->
+  <section class="section trends-section" id="s-trends" aria-label="Tendencias del retail">
+    <div class="container">
+      <div class="trends-grid">
+
+        <div>
+          <div class="section-header" data-fade>
+            <div class="section-header__tag">
+              <span class="chip chip--accent">Contexto</span>
+              <span class="chip">Retail 2026</span>
+            </div>
+            <div class="accent-line"></div>
+            <h2 class="display-lg">Las tendencias<br>que dominan<br><em style="color:var(--accent);font-style:normal;">hoy</em></h2>
+            <p class="body-lg" style="margin-top:1.5rem;max-width:440px;">
+              El retail de mejoramiento del hogar atraviesa su mayor transformación en décadas. 
+              Las tiendas que no evolucionen quedarán obsoletas.
+            </p>
+          </div>
+
+          <div class="trends-row" style="margin-top:2.5rem;">
+            <div class="trend-pill">
+              <span class="trend-pill__dot" style="background:var(--zone-1);"></span>
+              <div>
+                <div class="trend-pill__name">Omnicanalidad</div>
+                <div class="trend-pill__desc">Integración física-digital sin fricciones</div>
+              </div>
+            </div>
+            <div class="trend-pill">
+              <span class="trend-pill__dot" style="background:var(--zone-2);"></span>
+              <div>
+                <div class="trend-pill__name">Layout Flexible</div>
+                <div class="trend-pill__desc">Espacios modulares y adaptables</div>
+              </div>
+            </div>
+            <div class="trend-pill">
+              <span class="trend-pill__dot" style="background:var(--zone-3);"></span>
+              <div>
+                <div class="trend-pill__name">Experiencia Inmersiva</div>
+                <div class="trend-pill__desc">El cliente vive el producto</div>
+              </div>
+            </div>
+            <div class="trend-pill">
+              <span class="trend-pill__dot" style="background:var(--zone-4);"></span>
+              <div>
+                <div class="trend-pill__name">Espacios Pro</div>
+                <div class="trend-pill__desc">Foco en profesionales y proyectos</div>
+              </div>
+            </div>
+            <div class="trend-pill">
+              <span class="trend-pill__dot" style="background:var(--zone-5);"></span>
+              <div>
+                <div class="trend-pill__name">Sostenibilidad</div>
+                <div class="trend-pill__desc">Diseño responsable y circular</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contrast diagram -->
+        <div data-fade data-delay="0.2">
+          <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-xl);padding:2rem;overflow:hidden;">
+            <div style="font-family:var(--font-mono);font-size:0.65rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--text-tertiary);margin-bottom:1.5rem;">Tienda Hoy vs. Tienda Mañana</div>
+
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
+              <!-- Today -->
+              <div style="padding:1.2rem;background:var(--bg-3);border-radius:12px;border:1px solid var(--border);">
+                <div style="font-family:var(--font-mono);font-size:0.65rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--text-tertiary);margin-bottom:1rem;">ANTES</div>
+                <ul style="display:flex;flex-direction:column;gap:0.6rem;">
+                  <li style="font-size:0.82rem;color:var(--text-tertiary);display:flex;align-items:flex-start;gap:0.5rem;"><span style="color:rgba(212,82,58,0.8);font-size:0.9rem;flex-shrink:0;">—</span>Entrada funcional de productos</li>
+                  <li style="font-size:0.82rem;color:var(--text-tertiary);display:flex;align-items:flex-start;gap:0.5rem;"><span style="color:rgba(212,82,58,0.8);font-size:0.9rem;flex-shrink:0;">—</span>Pasillos de promoción</li>
+                  <li style="font-size:0.82rem;color:var(--text-tertiary);display:flex;align-items:flex-start;gap:0.5rem;"><span style="color:rgba(212,82,58,0.8);font-size:0.9rem;flex-shrink:0;">—</span>Layout rígido por categoría</li>
+                  <li style="font-size:0.82rem;color:var(--text-tertiary);display:flex;align-items:flex-start;gap:0.5rem;"><span style="color:rgba(212,82,58,0.8);font-size:0.9rem;flex-shrink:0;">—</span>Checkout único con fricción</li>
+                  <li style="font-size:0.82rem;color:var(--text-tertiary);display:flex;align-items:flex-start;gap:0.5rem;"><span style="color:rgba(212,82,58,0.8);font-size:0.9rem;flex-shrink:0;">—</span>Sin espacio para profesionales</li>
+                </ul>
+              </div>
+              <!-- Tomorrow -->
+              <div style="padding:1.2rem;background:rgba(212,28,28,0.05);border-radius:12px;border:1px solid rgba(212,28,28,0.2);">
+                <div style="font-family:var(--font-mono);font-size:0.65rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--accent);margin-bottom:1rem;">PROPUESTA</div>
+                <ul style="display:flex;flex-direction:column;gap:0.6rem;">
+                  <li style="font-size:0.82rem;color:var(--text-secondary);display:flex;align-items:flex-start;gap:0.5rem;"><span style="color:var(--accent);font-size:0.9rem;flex-shrink:0;">+</span>Plaza central social</li>
+                  <li style="font-size:0.82rem;color:var(--text-secondary);display:flex;align-items:flex-start;gap:0.5rem;"><span style="color:var(--accent);font-size:0.9rem;flex-shrink:0;">+</span>Showrooms de vida real</li>
+                  <li style="font-size:0.82rem;color:var(--text-secondary);display:flex;align-items:flex-start;gap:0.5rem;"><span style="color:var(--accent);font-size:0.9rem;flex-shrink:0;">+</span>8 secciones diferenciadas</li>
+                  <li style="font-size:0.82rem;color:var(--text-secondary);display:flex;align-items:flex-start;gap:0.5rem;"><span style="color:var(--accent);font-size:0.9rem;flex-shrink:0;">+</span>Checkout sin fricción</li>
+                  <li style="font-size:0.82rem;color:var(--text-secondary);display:flex;align-items:flex-start;gap:0.5rem;"><span style="color:var(--accent);font-size:0.9rem;flex-shrink:0;">+</span>Pro Hub dedicado 40-50%</li>
+                </ul>
+              </div>
+            </div>
+
+            <div style="margin-top:1.5rem;padding-top:1.5rem;border-top:1px solid var(--border);">
+              <div style="font-family:var(--font-mono);font-size:0.65rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--text-tertiary);margin-bottom:0.75rem;">Referentes globales</div>
+              <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
+                <span class="chip">Home Depot PRO</span>
+                <span class="chip">IKEA Experience</span>
+                <span class="chip">Leroy Merlin 2.0</span>
+                <span class="chip">B&Q Trade</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /trends-grid -->
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       03 LAS 8 SECCIONES
+       ══════════════════════════════════════════════════════ -->
+  <section class="section zones-section" id="s-zones" aria-label="Las 8 secciones de la tienda">
+    <div class="container">
+      <div class="section-header" style="position:relative;">
+        <div class="section-header__tag">
+          <span class="chip chip--accent">Arquitectura</span>
+        </div>
+        <div class="accent-line"></div>
+        <h2 class="display-lg">Las <span style="color:var(--accent);">8 Secciones</span><br>del Nuevo EASY</h2>
+        <p class="body-lg" style="margin-top:1rem;max-width:560px;">
+          Cada sección tiene identidad propia, audiencia específica y experiencia diseñada. 
+          Haz click en cualquier tarjeta para ver el detalle.
+        </p>
+      </div>
+
+      <div class="zones-grid" id="zones-grid">
+        <!-- Populated by JS -->
+        <!-- Fallback for no-JS -->
+        <noscript>
+          <p style="color:var(--text-secondary);">Habilita JavaScript para ver el contenido interactivo.</p>
+        </noscript>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       05 IDEA RECTORA
+       ══════════════════════════════════════════════════════ -->
+  <section class="section" id="s-idea" aria-label="Idea rectora" style="background:var(--bg);padding:var(--space-24) 0;">
+    <div class="container">
+      <div class="section-header" data-fade>
+        <div class="section-header__tag">
+          <span class="chip chip--accent">Concepto</span>
+        </div>
+        <div class="accent-line"></div>
+        <h2 class="display-lg">La <span style="color:var(--accent);">Idea</span><br>Rectora</h2>
+        <p class="body-lg" style="margin-top:1rem;max-width:580px;">
+          Todo el layout gira en torno a tres ejes de valor — Inspirarse, Diseñar, Ejecutar — 
+          con la Plaza Central como hub que los conecta y activa el recorrido completo de la tienda.
+        </p>
+      </div>
+
+      <!-- Idea Rectora diagram -->
+      <div data-fade data-delay="0.15" style="
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-xl);
+        overflow: hidden;
+        max-width: 860px;
+        margin: 0 auto 2.5rem;
+      ">
+        <img
+          src="assets/idea-rectora.png"
+          alt="Diagrama de la Idea Rectora: Plaza Central conecta Proyectos, DIY e Inspiración"
+          style="width:100%;display:block;"
+          loading="lazy"
+        />
+      </div>
+
+      <!-- Three pillars callout -->
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;max-width:860px;margin:0 auto;" data-fade data-delay="0.25">
+        <div style="padding:1.5rem;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);text-align:center;border-top:2px solid var(--zone-1);">
+          <div style="font-family:var(--font-display);font-size:1.4rem;color:var(--zone-1);letter-spacing:0.08em;margin-bottom:0.5rem;">EJECUTAR</div>
+          <p class="body-sm">Construcción · DIY · Herramientas. El cliente viene a hacer, no solo a comprar.</p>
+        </div>
+        <div style="padding:1.5rem;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);text-align:center;border-top:2px solid var(--zone-3);">
+          <div style="font-family:var(--font-display);font-size:1.4rem;color:var(--zone-3);letter-spacing:0.08em;margin-bottom:0.5rem;">DISEÑAR</div>
+          <p class="body-sm">Proyectos completos · Asesoría · Studio. Del plano a la realidad en una sola visita.</p>
+        </div>
+        <div style="padding:1.5rem;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);text-align:center;border-top:2px solid var(--zone-2);">
+          <div style="font-family:var(--font-display);font-size:1.4rem;color:var(--zone-2);letter-spacing:0.08em;margin-bottom:0.5rem;">INSPIRARSE</div>
+          <p class="body-sm">Ambientes · Lifestyle · Garden. La tienda como fuente de ideas para el hogar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       06 RECORRIDO EN PLANTA
+       ══════════════════════════════════════════════════════ -->
+  <section class="section" id="s-recorrido" aria-label="Recorrido en planta" style="background:var(--bg-2);padding:var(--space-24) 0;">
+    <div class="container">
+      <div class="section-header" data-fade>
+        <div class="section-header__tag">
+          <span class="chip chip--accent">Planta</span>
+          <span class="chip">Flujo de Cliente</span>
+        </div>
+        <div class="accent-line"></div>
+        <h2 class="display-lg">El Recorrido<br>en <span style="color:var(--accent);">Planta</span></h2>
+        <p class="body-lg" style="margin-top:1rem;max-width:580px;">
+          La Plaza Central actúa como hub de distribución: desde ella el cliente accede 
+          naturalmente a Construcción, Proyectos, Inspiración y Garden según su intención de compra.
+        </p>
+      </div>
+
+      <!-- Planta recorrido image -->
+      <div data-fade data-delay="0.15" style="
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-xl);
+        overflow: hidden;
+        margin-bottom: 2.5rem;
+      ">
+        <img
+          src="assets/planta-recorrido.png"
+          alt="Planta esquemática del recorrido de la tienda: Construcción, DIY, Plaza Central, Inspiración y Garden"
+          style="width:100%;display:block;"
+          loading="lazy"
+        />
+      </div>
+
+      <!-- Flow callouts -->
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;" data-fade data-delay="0.25">
+        <div class="zone-card" style="--card-color:var(--zone-4)">
+          <div class="zone-card__name" style="font-size:1rem;">Construcción</div>
+          <div class="zone-card__subtitle">Acceso lateral izquierdo</div>
+          <p class="body-sm" style="margin-top:0.5rem;">Entrada directa para el profesional. Layout warehouse, drive-in y Pro Desk sin rodeos.</p>
+        </div>
+        <div class="zone-card" style="--card-color:var(--zone-1)">
+          <div class="zone-card__name" style="font-size:1rem;">Plaza Central</div>
+          <div class="zone-card__subtitle">Acceso principal · Hub</div>
+          <p class="body-sm" style="margin-top:0.5rem;">El corazón de la tienda. Desde aquí el cliente elige hacia dónde quiere ir.</p>
+        </div>
+        <div class="zone-card" style="--card-color:var(--zone-2)">
+          <div class="zone-card__name" style="font-size:1rem;">Inspiración</div>
+          <div class="zone-card__subtitle">Zona residencial</div>
+          <p class="body-sm" style="margin-top:0.5rem;">Showrooms de ambientes completos. El cliente vive el producto antes de comprarlo.</p>
+        </div>
+        <div class="zone-card" style="--card-color:var(--zone-5)">
+          <div class="zone-card__name" style="font-size:1rem;">Garden</div>
+          <div class="zone-card__subtitle">Acceso lateral derecho</div>
+          <p class="body-sm" style="margin-top:0.5rem;">Extensión exterior o zona diferenciada. Acceso propio para compras de jardinería.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       07 CIERRE / OUTRO
+       ══════════════════════════════════════════════════════ -->
+  <section class="section outro-section" id="s-outro" aria-label="Cierre de presentación">
+    <div class="outro__content">
+
+      <div style="font-family:var(--font-mono);font-size:0.65rem;letter-spacing:0.3em;text-transform:uppercase;color:var(--text-tertiary);margin-bottom:2rem;">
+        Cencosud · Propuesta Estratégica · 2026
+      </div>
+
+      <span class="outro__brand">E<span>A</span>SY</span>
+
+      <div class="outro__tagline">
+        El Futuro del Retail de Mejoramiento del Hogar en Latinoamérica
+      </div>
+
+      <a href="#s-hero" class="outro__cta" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">
+        Volver al inicio
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 14V2M2 8L8 2L14 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+
+      <div class="outro__logos" style="margin-top:4rem;display:flex;align-items:center;justify-content:center;gap:2rem;opacity:0.5;">
+        <img src="assets/logo_easy.png" alt="EASY Cencosud" style="height:56px;width:auto;border-radius:50%;"/>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       Zone Detail Modal
+       ══════════════════════════════════════════════════════ -->
+  <div class="zone-detail" id="zone-detail" role="dialog" aria-modal="true" aria-label="Detalle de zona">
+    <div class="zone-detail__card">
+      <div class="zone-detail__inner">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Scripts ──────────────────────────────────────────── -->
+  <script src="js/main.js"></script>
+
+</body>
+</html>
